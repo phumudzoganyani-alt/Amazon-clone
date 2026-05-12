@@ -6,7 +6,7 @@ import smartwatch from "../assets/smartwatch.jpg";
 import fantasy from "../assets/fantasy.jpg";
 import scifi from "../assets/scifi.jpg";
 import thoughts from "../assets/thoughts.jpg";
-import biography from "../assets/biography.jpg";
+import biography from "../assets/Biography.jpg";
 import toaster from "../assets/toaster.jpg";
 import blender from "../assets/blender.jpg";
 import coffee from "../assets/coffee.jpg";
