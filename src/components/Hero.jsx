@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { IoMenu } from "react-icons/io5";
 import "../App.css";
 import Sidebar from "./Sidebar";
-import accessories from "./assets/accesories.jpg";
+import accessories from "../assets/accesories.jpg";
 
 export default function Hero() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
