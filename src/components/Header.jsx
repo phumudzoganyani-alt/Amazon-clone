@@ -3,6 +3,7 @@ import { IoSearchOutline, IoCartOutline, IoMenu } from "react-icons/io5";
 import "../App.css";
 import { useStateValue } from "../StateProvider";
 import { Link } from "react-router-dom";
+import logo from "../assets/logo.png";
 
 export default function Header() {
   const [{ basket, isSidebarOpen }, dispatch] = useStateValue();
@@ -29,7 +30,7 @@ export default function Header() {
       type: "SET_SIDEBAR_OPEN",
       isSidebarOpen: !isSidebarOpen,
     });
-   
+
     document.body.classList.toggle("no-scroll", !isSidebarOpen);
   };
 
@@ -42,11 +43,9 @@ export default function Header() {
 
   return (
     <div className="Header">
-     
-
       <div className="logo">
         <Link to="/">
-          <img src="src/assets/logo.png" alt="logo" />
+          <img src={logo} alt="logo" />
         </Link>
       </div>
 

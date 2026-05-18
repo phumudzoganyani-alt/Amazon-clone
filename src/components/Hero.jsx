@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { IoMenu } from "react-icons/io5";
 import "../App.css";
 import Sidebar from "./Sidebar";
-
+import accessories from "./assets/accesories.jpg";
 
 export default function Hero() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
@@ -39,7 +39,7 @@ export default function Hero() {
 
       <div className="burner">
         <h1>ACCESORIES AND PHONES</h1>
-        <img src="src/assets/accesories.jpg" alt="burner" />
+        <img src={accessories} alt="burner" />
       </div>
     </div>
   );
