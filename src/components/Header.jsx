@@ -46,7 +46,7 @@ export default function Header() {
 
       <div className="logo">
         <Link to="/">
-          <img src="/src/assets/logo.png" alt="logo" />
+          <img src="src/assets/logo.png" alt="logo" />
         </Link>
       </div>
 
